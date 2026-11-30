@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="My HTML foundations final assessment covering document structure, navigation, content and forms."
+    />
+    <meta name="author" content="HTML Student" />
+    <title>HTML Foundations Final Assessment</title>
+  </head>
+  <body>
+    <header>
+      <h1>My Website</h1>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="Home">
+        <h2>Welcome to My Website</h2>
+        <p>Welcome to my HTML foundations final assessment.</p>
+        <p>
+          I am learning to build meaningful web pages using
+          <strong>HTML5</strong>.
+        </p>
+      </section>
+
+      <section id="about">
+        <p>
+          Frontend development involes building the part of an application users
+          interact with.
+        </p>
+        <p>Things frontend developers learn:</p>
+        <ul>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+        </ul>
+        <p><em>Consistent practice helps developers improve.</em></p>
+      </section>
+
+      <section id="projects">
+        <h2>My Projects</h2>
+        <ol>
+          <li>Create an HTML document.</li>
+          <li>Build a navigation menu.</li>
+          <li>Structure website content.</li>
+          <li>Create an accessible contact form.</li>
+        </ol>
+
+        <h3>HTML Description</h3>
+
+        <dl>
+          <dt>HTML</dt>
+          <dd>HyperText Markup Language, used to structure web content.</dd>
+
+          <dt>Semantic HTML</dt>
+          <dd>HTML elements that describe the meaning of content.</dd>
+        </dl>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Contact Information</legend>
+
+            <p>
+              <label for="name">Name:</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                minlength="2"
+                maxlength="80"
+              />
+            </p>
+
+            <p>
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </p>
+
+            <p>
+              <label for="phone">Phone:</label>
+              <input type="tel" id="phone" name="phone" required />
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Message Information</legend>
+            <p>
+              <label for="subject">Subject:</label>
+              <input type="text" id="subject" name="subject" required />
+            </p>
+
+            <p>
+              <label for="message">Message:</label>
+            </p>
+
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              cols="40"
+              required
+              minlength="10"
+            ></textarea>
+          </fieldset>
+
+          <p>
+            <button type="submit">Submit</button>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 My Website. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

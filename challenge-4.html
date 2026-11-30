@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact form for sending an enquiry." />
+    <title>Contact Form</title>
+  </head>
+  <body>
+    <header>
+      <h1>Contact Us</h1>
+    </header>
+
+    <main>
+      <section>
+        <h2>Send us a message</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Your Contact Details</legend>
+            <p>
+              <label for="name">Name:</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                minlength="2"
+                maxlength="80"
+              />
+            </p>
+            <p>
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </p>
+            <p>
+              <label for="phone">Phone:</label>
+              <input type="tel" id="phone" name="phone" required />
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Message Details</legend>
+            <p>
+              <label for="subject">Subject:</label>
+              <input type="text" id="subject" name="subject" required />
+            </p>
+            <p>
+              <label for="message">Message:</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                cols="40"
+                required
+                minlength="10"
+                maxlength="500"
+              ></textarea>
+            </p>
+          </fieldset>
+          <p>
+            <input type="submit" value="Send Message" />
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>Thank you for contacting us.</p>
+    </footer>
+  </body>
+</html>
